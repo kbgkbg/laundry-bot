@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Logs
+*.log
+nohup.out
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Model artifacts / data (kept on HuggingFace, not git)
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+datasets/
+*.parquet
+*.mp4
+*.arrow
+
+# TRT engines (rebuilt locally)
+gr00t_trt_deployment/
+
+# Wandb
+wandb/
+
+# Eval per-checkpoint logs (large) — only summaries kept in results/
+results/ckpt*.log
+results/eval_*.log
+
+# Temporary
+*.tmp
+*.bak
+.cache/
