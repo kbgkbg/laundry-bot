@@ -1,0 +1,19 @@
+{
+  "left_arm_shoulder_pan.pos": -0.4654493376297921,
+  "left_arm_shoulder_lift.pos": -100.0,
+  "left_arm_elbow_flex.pos": 99.2756903576279,
+  "left_arm_wrist_flex.pos": 71.79171791717917,
+  "left_arm_wrist_roll.pos": 0.12210012210012167,
+  "left_arm_gripper.pos": 2.5,
+  "right_arm_shoulder_pan.pos": -0.7230657989877045,
+  "right_arm_shoulder_lift.pos": -100.0,
+  "right_arm_elbow_flex.pos": 99.72850678733033,
+  "right_arm_wrist_flex.pos": 69.85530546623795,
+  "right_arm_wrist_roll.pos": 0.7816316560820695,
+  "right_arm_gripper.pos": 3.266666666666666,
+  "head_motor_1.pos": 0.14174344436570152,
+  "head_motor_2.pos": -1.0600706713780852,
+  "x.vel": 0.0,
+  "y.vel": 0.0,
+  "theta.vel": 0.0
+}
